@@ -36,19 +36,13 @@
 
 ## 安装
 
-在 DSH 的 **插件** 页点 **添加插件**，输入包名：
-
-```text
-dsh-thought-checkpoint
-```
-
-或使用命令行：
+0.1.0 尚未发布到 npm。商店收录前可以先从 GitHub 源安装：
 
 ```sh
-dsh plugin --profile web add dsh-thought-checkpoint
+dsh plugin --profile web add github:alexacllfz-loong/dsh-thought-checkpoint
 ```
 
-安装完成后，新建一个会话或刷新页面。
+等这条记录被商店收录后，也可以直接在 **插件** 页搜索「思路校准」或 `dsh-thought-checkpoint`。安装完成后，新建一个会话或刷新页面。
 
 需要带可回答用户问答界面的 DSH 会话（本版本在 DSH 0.3.0-rc.4 的 Web profile 中实测）。没有回答界面时，工具不会卡住，会告诉模型没有得到用户方向。
 

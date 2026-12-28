@@ -25,13 +25,13 @@ Only when the model has already done the research it can do, at least two defens
 
 ## Install
 
-In DSH's **Plugins** page, choose **Add plugin** and enter `dsh-thought-checkpoint`. Or run:
+Version 0.1.0 is not on npm yet. Install directly from GitHub:
 
 ```sh
-dsh plugin --profile web add dsh-thought-checkpoint
+dsh plugin --profile web add github:alexacllfz-loong/dsh-thought-checkpoint
 ```
 
-Tested with DSH 0.3.0-rc.4 in the Web profile. An answer UI for `userQuestions` is required; without one, the tool reports that no direction was received instead of waiting forever.
+Once the plugin has been accepted by the marketplace, search for “思路校准” or `dsh-thought-checkpoint` on the **Plugins** page. Tested with DSH 0.3.0-rc.4 in the Web profile. An answer UI for `userQuestions` is required; without one, the tool reports that no direction was received instead of waiting forever.
 
 ## Limitations
 
