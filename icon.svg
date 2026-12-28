@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-labelledby="title">
+  <title id="title">Thought checkpoint</title>
+  <path d="M18 31V23.2" fill="none" stroke="#6E7B8B" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M18 23C18 18.4 11.8 18.7 10.9 13.5" fill="none" stroke="#4C6FE5" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M18 23C18 18.4 24.2 18.7 25.1 13.5" fill="none" stroke="#D9892B" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="18" cy="23" r="2.55" fill="none" stroke="#6E7B8B" stroke-width="1.9"/>
+  <circle cx="10.8" cy="13.2" r="1.9" fill="#4C6FE5"/>
+  <circle cx="25.2" cy="13.2" r="1.9" fill="#D9892B"/>
+</svg>

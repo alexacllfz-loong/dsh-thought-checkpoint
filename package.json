@@ -1,0 +1,56 @@
+{
+  "name": "dsh-thought-checkpoint",
+  "version": "0.1.0",
+  "description": "Pause at a real fork before judging: show the competing directions, evidence and costs, then let the user choose.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-180.png",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "thought-checkpoint",
+    "reasoning",
+    "clarification",
+    "ask-before-judgment"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexacllfz-loong/dsh-thought-checkpoint.git"
+  },
+  "homepage": "https://github.com/alexacllfz-loong/dsh-thought-checkpoint#readme",
+  "bugs": {
+    "url": "https://github.com/alexacllfz-loong/dsh-thought-checkpoint/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
