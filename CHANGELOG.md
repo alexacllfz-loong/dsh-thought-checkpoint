@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-31
+
+- Declare compatibility with DSH 0.4.0-rc.2 (`engines.dsh` now accepts `^0.3.0-rc.4 || ^0.4.0-rc.2`).
+- Verified the tool still uses the same DSH services on 0.4.0-rc.2: `ctx.tools.register()`, `ctx.systemPrompt.section()`, `ctx.userQuestions.ask()` and `ctx.agents.turnBoundaryOf()`.
+- No runtime code changes were needed.
+
 ## 0.1.0 — 2026-12-28
 
 - First release.

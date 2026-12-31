@@ -25,20 +25,20 @@ Only when the model has already done the research it can do, at least two defens
 
 ## Install
 
-Version 0.1.0 is not on npm yet. Install directly from GitHub:
+Version 0.1.1 is not on npm yet. Install directly from GitHub:
 
 ```sh
 dsh plugin --profile web add github:alexacllfz-loong/dsh-thought-checkpoint
 ```
 
-Once the plugin has been accepted by the marketplace, search for “思路校准” or `dsh-thought-checkpoint` on the **Plugins** page. Tested with DSH 0.3.0-rc.4 in the Web profile. An answer UI for `userQuestions` is required; without one, the tool reports that no direction was received instead of waiting forever.
+Once the plugin has been accepted by the marketplace, search for “思路校准” or `dsh-thought-checkpoint` on the **Plugins** page. Tested with DSH 0.3.0-rc.4 and 0.4.0-rc.2 in the Web profile. An answer UI for `userQuestions` is required; without one, the tool reports that no direction was received instead of waiting forever.
 
 ## Limitations
 
 - The pause happens at a model-step boundary via a tool call. The plugin does not intercept or parse private reasoning streams; it displays the model's curated decision brief.
 - DSH does not allow a running subagent to ask the user directly. The tool tells a subagent to return the unresolved fork to its parent instead.
 - Whether to ask is ultimately the model's judgment. The schema enforces evidence and cost fields, rejects recommended labels and surfaces skipped/cancelled outcomes explicitly; it cannot prove what the model privately considered.
-- Version 0.1.0 uses Chinese model-facing prompts, card labels and validation messages. The English locale metadata and README are provided for discovery only.
+- This version uses Chinese model-facing prompts, card labels and validation messages. The English locale metadata and README are provided for discovery only.
 - No timer, no additional model calls, no telemetry and no network requests. This is not a replacement for permission approvals.
 
 ## License

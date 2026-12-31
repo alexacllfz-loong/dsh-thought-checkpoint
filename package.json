@@ -1,6 +1,6 @@
 {
   "name": "dsh-thought-checkpoint",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pause at a real fork before judging: show the competing directions, evidence and costs, then let the user choose.",
   "type": "module",
   "license": "MIT",
@@ -38,7 +38,7 @@
     "url": "https://github.com/alexacllfz-loong/dsh-thought-checkpoint/issues"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.4",
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.2",
     "node": ">=20"
   },
   "dsh": {
